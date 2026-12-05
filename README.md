@@ -6,7 +6,7 @@
 
 本页按设备系统整理常被统称为“翻墙软件”“梯子软件”或“VPN 客户端”的代理工具，并链接到 Clash、v2rayN、Shadowrocket 等客户端的下载、机场订阅导入、节点切换和规则配置教程。这类客户端本身通常不提供线路；使用机场服务时仍需导入订阅或手动添加代理节点，并确认客户端支持相应的订阅格式与协议。它们与一键登录的商业 VPN 并不完全相同。
 
-还没有可导入的订阅地址？可先[比较机场套餐与价格](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)，或通过[机场卡片汇总](https://eoht.net/serve/airport/cards)筛选流量与通用订阅支持；下单前再到[机场优惠码汇总](https://eoht.net/serve/airport/coupons)核对折扣条件。购买后按设备选择下方客户端完成导入。
+已有机场套餐时，登录服务商的用户中心，复制与所选客户端格式匹配的**订阅地址**。还没有订阅地址时，可先[比较机场套餐与价格](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)，或通过[机场卡片汇总](https://eoht.net/serve/airport/cards)筛选流量与通用订阅支持；下单前再到[机场优惠码汇总](https://eoht.net/serve/airport/coupons)核对折扣条件。购买后按设备选择下方客户端完成导入。
 
 <a id="choose-client-by-profile"></a>
 
