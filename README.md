@@ -25,7 +25,9 @@
 | Stash | 使用兼容的 Stash/Clash YAML 配置，或通过远程代理集单独更新节点 | 确认策略组引用了节点，并检查目标请求使用的策略 |
 | Egern | YAML 模板提供结构，外部策略接入节点订阅 | 免费下载/内购条件见 App Store；检查外部策略和规则 |
 
-下面各篇给出原项目或开发者下载入口。截图是既有界面示例，本次未在所有平台逐版本安装测试；下载时以发行页或 App Store 的兼容要求为准。延迟测试、VPN 图标和“已连接”均不能单独证明目标服务可用，还应检查真实请求与命中规则。
+各篇教程附有开发者的下载入口，支持的系统版本可在发行页或 App Store 查看。连接后打开目标网站，在客户端的请求记录中查看命中的规则与节点。
+
+**导入时提示地址无效**：回到机场用户中心，用复制按钮重新获取订阅链接。如果从翻译后的网页手动复制过地址，先切回原文。
 
 <a id="windows-proxy-clients"></a>
 
@@ -90,4 +92,4 @@ iPhone 和 iPad 可按下方教程导入订阅。Apple TV 用户也可在 Loon�
 
 [v2rayN](https://github.com/2dust/v2rayN/releases)、[FlClash](https://eoht.net/serve/antiwall/flclash)、[Clash Verge Rev](https://eoht.net/serve/antiwall/clash-verge-rev)和 [Clash Party](https://eoht.net/serve/antiwall/clash-party)提供 Linux 发行入口。选择与你的发行版、CPU 架构及桌面环境匹配的包，TUN 权限与服务安装按该客户端文档处理。
 
-Linux 应用是否遵循桌面系统代理各不相同。先确认请求进入客户端，再判断规则与节点；不要将 Windows 托盘操作、macOS 权限提示或 Android VPN 设置直接套用到 Linux。
+Linux 应用对桌面系统代理的支持各不相同。先确认目标应用的请求进入客户端，再检查匹配的规则和节点。
